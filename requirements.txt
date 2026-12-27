@@ -1,0 +1,7 @@
+numpy==2.5.5
+scipy==1.18.1
+opencv-contrib-python-headless==5.1.0.95
+av==19.1.0
+mcap==1.7.0
+mcap-protobuf-support==0.6.0
+PyYAML==6.0.5

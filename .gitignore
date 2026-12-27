@@ -1,0 +1,21 @@
+# Local runtime and working data
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+work/
+reproduced/
+scene_manip/
+
+# Regenerated reconstruction data and delivery artifacts
+pointclouds/
+reconstruction*.mp4
+reconstruction*.rrd
+poses.json
+fixed_calibration.json
+pointcloud_stats.json
+validation.json
+说明.pdf
+/final/
+/.final-building/
+*.onnx
